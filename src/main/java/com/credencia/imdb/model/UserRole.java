@@ -1,4 +1,6 @@
 package com.credencia.imdb.model;
 
-public class UserRole {
+public enum UserRole {
+    USER,
+    ADMIN
 }
