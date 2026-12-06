@@ -59,3 +59,30 @@ También he utilizado repositorios para realizar las consultas a la base de dato
 He utilizado ChatGPT como ayuda durante el desarrollo del proyecto, principalmente para resolver dudas, entender algunos errores y recibir orientación sobre cómo configurar y organizar el código.
 
 También me ha servido para comprender mejor algunas partes de Spring Boot, JPA y las relaciones entre las entidades.
+
+## 8. Decisiones técnicas
+
+**1. ¿Qué lado controla las relaciones muchos a muchos?**
+
+En las relaciones entre películas y directores, y entre películas y géneros, el lado propietario es Movie, porque es donde están definidos los `@JoinTable`. En Director y Genre se utiliza `mappedBy` para indicar que la relación se controla desde Movie.
+
+**2. ¿Por qué Role es una clase y no una relación muchos a muchos normal?**
+
+Porque no solo necesito relacionar actores con películas, también necesito guardar el personaje que interpreta cada actor. Por eso he creado Role, que contiene las relaciones con Actor y Movie y el nombre del personaje.
+
+**3. ¿Por qué MovieList y Movie tienen una relación unidireccional?**
+
+Porque desde una lista necesito poder acceder a sus películas, pero no necesito que cada película tenga que conocer todas las listas en las que aparece. Por eso la relación está definida solamente en MovieList.
+
+**4. ¿Cómo funcionan las eliminaciones y las cascadas?**
+
+He utilizado `CascadeType.REMOVE` en las relaciones de Movie con Role y Comment para facilitar la eliminación de los elementos relacionados. En la comprobación 10 también elimino primero las relaciones y los datos de prueba antes de borrar la película.
+
+**5. ¿Cómo evito LazyInitializationException?**
+
+Las operaciones que necesitan acceder a las relaciones se realizan dentro de una transacción, utilizando `@Transactional`. Así puedo acceder a los datos relacionados mientras la sesión de Hibernate sigue abierta.
+
+**6. ¿Por qué utilizo Integer y Long en los identificadores?**
+
+He utilizado Integer en entidades como Movie, Actor y Director, y Long en User, Comment y MovieList. La elección depende del tipo de identificador utilizado y del tamaño previsto para los valores.
+
