@@ -1,0 +1,242 @@
+C:\Users\cr079\.jdks\temurin-21.0.13.1\bin\java.exe -XX:TieredStopAtLevel=1 -Dspring.output.ansi.enabled=always -Dcom.sun.management.jmxremote -Dspring.jmx.enabled=true -Dspring.liveBeansView.mbeanDomain -Dspring.application.admin.enabled=true "-Dmanagement.endpoints.jmx.exposure.include=*" "-javaagent:C:\Program Files\JetBrains\IntelliJ IDEA 2026.3.1\plugins\java\lib\idea_rt.jar=59487" -Dfile.encoding=UTF-8 -Dsun.stdout.encoding=UTF-8 -Dsun.stderr.encoding=UTF-8 -classpath C:\Users\cr079\IdeaProjects\imdb_dwes\target\classes;C:\Users\cr079\.m2\repository\org\springframework\boot\spring-boot-starter-data-jpa\4.2.0\spring-boot-starter-data-jpa-4.2.0.jar;C:\Users\cr079\.m2\repository\org\springframework\boot\spring-boot-starter\4.2.0\spring-boot-starter-4.2.0.jar;C:\Users\cr079\.m2\repository\org\springframework\boot\spring-boot-starter-logging\4.2.0\spring-boot-starter-logging-4.2.0.jar;C:\Users\cr079\.m2\repository\ch\qos\logback\logback-classic\1.6.6\logback-classic-1.6.6.jar;C:\Users\cr079\.m2\repository\ch\qos\logback\logback-core\1.6.6\logback-core-1.6.6.jar;C:\Users\cr079\.m2\repository\org\apache\logging\log4j\log4j-to-slf4j\2.26.1\log4j-to-slf4j-2.26.1.jar;C:\Users\cr079\.m2\repository\org\apache\logging\log4j\log4j-api\2.26.1\log4j-api-2.26.1.jar;C:\Users\cr079\.m2\repository\org\slf4j\jul-to-slf4j\2.0.20\jul-to-slf4j-2.0.20.jar;C:\Users\cr079\.m2\repository\org\springframework\boot\spring-boot-autoconfigure\4.2.0\spring-boot-autoconfigure-4.2.0.jar;C:\Users\cr079\.m2\repository\jakarta\annotation\jakarta.annotation-api\3.0.0\jakarta.annotation-api-3.0.0.jar;C:\Users\cr079\.m2\repository\org\yaml\snakeyaml\2.7\snakeyaml-2.7.jar;C:\Users\cr079\.m2\repository\org\springframework\boot\spring-boot-starter-jdbc\4.2.0\spring-boot-starter-jdbc-4.2.0.jar;C:\Users\cr079\.m2\repository\com\zaxxer\HikariCP\7.1.0\HikariCP-7.1.0.jar;C:\Users\cr079\.m2\repository\org\slf4j\slf4j-api\2.0.20\slf4j-api-2.0.20.jar;C:\Users\cr079\.m2\repository\org\springframework\boot\spring-boot-data-jpa\4.2.0\spring-boot-data-jpa-4.2.0.jar;C:\Users\cr079\.m2\repository\org\springframework\boot\spring-boot-data-commons\4.2.0\spring-boot-data-commons-4.2.0.jar;C:\Users\cr079\.m2\repository\org\springframework\boot\spring-boot-persistence\4.2.0\spring-boot-persistence-4.2.0.jar;C:\Users\cr079\.m2\repository\org\springframework\data\spring-data-commons\4.2.0\spring-data-commons-4.2.0.jar;C:\Users\cr079\.m2\repository\org\springframework\boot\spring-boot-hibernate\4.2.0\spring-boot-hibernate-4.2.0.jar;C:\Users\cr079\.m2\repository\org\springframework\boot\spring-boot-jpa\4.2.0\spring-boot-jpa-4.2.0.jar;C:\Users\cr079\.m2\repository\jakarta\persistence\jakarta.persistence-api\3.2.0\jakarta.persistence-api-3.2.0.jar;C:\Users\cr079\.m2\repository\org\hibernate\orm\hibernate-core\7.4.15.Final\hibernate-core-7.4.15.Final.jar;C:\Users\cr079\.m2\repository\jakarta\transaction\jakarta.transaction-api\2.0.1\jakarta.transaction-api-2.0.1.jar;C:\Users\cr079\.m2\repository\org\jboss\logging\jboss-logging\3.6.3.Final\jboss-logging-3.6.3.Final.jar;C:\Users\cr079\.m2\repository\org\hibernate\models\hibernate-models\1.1.2\hibernate-models-1.1.2.jar;C:\Users\cr079\.m2\repository\org\glassfish\jaxb\jaxb-runtime\4.0.9\jaxb-runtime-4.0.9.jar;C:\Users\cr079\.m2\repository\org\glassfish\jaxb\jaxb-core\4.0.9\jaxb-core-4.0.9.jar;C:\Users\cr079\.m2\repository\org\eclipse\angus\angus-activation\2.0.3\angus-activation-2.0.3.jar;C:\Users\cr079\.m2\repository\org\glassfish\jaxb\txw2\4.0.9\txw2-4.0.9.jar;C:\Users\cr079\.m2\repository\com\sun\istack\istack-commons-runtime\4.1.2\istack-commons-runtime-4.1.2.jar;C:\Users\cr079\.m2\repository\jakarta\inject\jakarta.inject-api\2.0.1\jakarta.inject-api-2.0.1.jar;C:\Users\cr079\.m2\repository\org\springframework\spring-orm\7.1.0\spring-orm-7.1.0.jar;C:\Users\cr079\.m2\repository\org\springframework\data\spring-data-jpa\4.2.0\spring-data-jpa-4.2.0.jar;C:\Users\cr079\.m2\repository\org\springframework\spring-context\7.1.0\spring-context-7.1.0.jar;C:\Users\cr079\.m2\repository\org\springframework\spring-expression\7.1.0\spring-expression-7.1.0.jar;C:\Users\cr079\.m2\repository\io\micrometer\micrometer-observation\1.18.0\micrometer-observation-1.18.0.jar;C:\Users\cr079\.m2\repository\io\micrometer\micrometer-commons\1.18.0\micrometer-commons-1.18.0.jar;C:\Users\cr079\.m2\repository\org\springframework\spring-aop\7.1.0\spring-aop-7.1.0.jar;C:\Users\cr079\.m2\repository\org\springframework\spring-tx\7.1.0\spring-tx-7.1.0.jar;C:\Users\cr079\.m2\repository\org\springframework\spring-beans\7.1.0\spring-beans-7.1.0.jar;C:\Users\cr079\.m2\repository\org\antlr\antlr4-runtime\4.13.2\antlr4-runtime-4.13.2.jar;C:\Users\cr079\.m2\repository\org\springframework\spring-aspects\7.1.0\spring-aspects-7.1.0.jar;C:\Users\cr079\.m2\repository\org\aspectj\aspectjweaver\1.9.27\aspectjweaver-1.9.27.jar;C:\Users\cr079\.m2\repository\org\springframework\boot\spring-boot-jdbc\4.2.0\spring-boot-jdbc-4.2.0.jar;C:\Users\cr079\.m2\repository\org\springframework\boot\spring-boot\4.2.0\spring-boot-4.2.0.jar;C:\Users\cr079\.m2\repository\org\springframework\boot\spring-boot-sql\4.2.0\spring-boot-sql-4.2.0.jar;C:\Users\cr079\.m2\repository\org\springframework\boot\spring-boot-transaction\4.2.0\spring-boot-transaction-4.2.0.jar;C:\Users\cr079\.m2\repository\org\springframework\spring-jdbc\7.1.0\spring-jdbc-7.1.0.jar;C:\Users\cr079\.m2\repository\org\mariadb\jdbc\mariadb-java-client\3.5.11\mariadb-java-client-3.5.11.jar;C:\Users\cr079\.m2\repository\org\projectlombok\lombok\1.18.48\lombok-1.18.48.jar;C:\Users\cr079\.m2\repository\jakarta\xml\bind\jakarta.xml.bind-api\4.0.5\jakarta.xml.bind-api-4.0.5.jar;C:\Users\cr079\.m2\repository\jakarta\activation\jakarta.activation-api\2.1.4\jakarta.activation-api-2.1.4.jar;C:\Users\cr079\.m2\repository\net\bytebuddy\byte-buddy\1.18.17\byte-buddy-1.18.17.jar;C:\Users\cr079\.m2\repository\org\springframework\spring-core\7.1.0\spring-core-7.1.0.jar;C:\Users\cr079\.m2\repository\commons-logging\commons-logging\1.4.0\commons-logging-1.4.0.jar;C:\Users\cr079\.m2\repository\org\jspecify\jspecify\1.0.1\jspecify-1.0.1.jar com.credencia.imdb.ImdbDwesApplication
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v4.2.0)
+
+2026-12-06T23:04:32.922+01:00  INFO 35472 --- [imdb_dwes] [           main] com.credencia.imdb.ImdbDwesApplication   : Starting ImdbDwesApplication using Java 21.0.13.1 with PID 35472 (C:\Users\cr079\IdeaProjects\imdb_dwes\target\classes started by cr079 in C:\Users\cr079\IdeaProjects\imdb_dwes)
+2026-12-06T23:04:32.924+01:00  INFO 35472 --- [imdb_dwes] [           main] com.credencia.imdb.ImdbDwesApplication   : No active profile set, falling back to 1 default profile: "default"
+2026-12-06T23:04:33.145+01:00  INFO 35472 --- [imdb_dwes] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-06T23:04:33.178+01:00  INFO 35472 --- [imdb_dwes] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 29 ms. Found 8 JPA repository interfaces.
+2026-12-06T23:04:33.328+01:00  INFO 35472 --- [imdb_dwes] [           main] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-12-06T23:04:33.355+01:00  INFO 35472 --- [imdb_dwes] [           main] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.4.15.Final
+2026-12-06T23:04:33.582+01:00  INFO 35472 --- [imdb_dwes] [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-06T23:04:33.599+01:00  INFO 35472 --- [imdb_dwes] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-12-06T23:04:33.647+01:00  INFO 35472 --- [imdb_dwes] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection org.mariadb.jdbc.Connection@44bc2449
+2026-12-06T23:04:33.648+01:00  INFO 35472 --- [imdb_dwes] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-12-06T23:04:33.682+01:00  INFO 35472 --- [imdb_dwes] [           main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mariadb://localhost/imdb_dwes]
+	Database driver: MariaDB Connector/J
+	Database dialect: MariaDBDialect
+	Database version: 11.4.14
+	Default catalog/schema: imdb_dwes/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-06T23:04:34.217+01:00  INFO 35472 --- [imdb_dwes] [           main] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-06T23:04:34.349+01:00  INFO 35472 --- [imdb_dwes] [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-06T23:04:34.385+01:00  INFO 35472 --- [imdb_dwes] [           main] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-12-06T23:04:34.609+01:00  INFO 35472 --- [imdb_dwes] [           main] com.credencia.imdb.ImdbDwesApplication   : Started ImdbDwesApplication in 1.905 seconds (process running for 2.224)
+
+========== IMDB DWES · COMPROBACIONES ==========
+
+== 1 · Ficha de Matrix ==
+Hibernate: select m1_0.id,m1_0.name,m1_0.poster_url,m1_0.rating,m1_0.year from movies m1_0 where m1_0.id=?
+Matrix, The (1999) - Nota: 8.5
+Géneros:
+Hibernate: select g1_0.movie_id,g1_1.id,g1_1.name from movies_genres g1_0 join genres g1_1 on g1_1.id=g1_0.genre_id where g1_0.movie_id=?
+ - Thriller
+ - Sci-Fi
+ - Action
+Directores:
+Hibernate: select d1_0.movie_id,d1_1.id,d1_1.first_name,d1_1.last_name from movies_directors d1_0 join directors d1_1 on d1_1.id=d1_0.director_id where d1_0.movie_id=?
+ - Larry Wachowski
+ - Andy Wachowski
+
+== 2 · Reparto de Matrix ==
+Hibernate: select r1_0.id,r1_0.actor_id,r1_0.role,r1_0.movie_id from roles r1_0 left join actors a1_0 on a1_0.id=r1_0.actor_id where r1_0.movie_id=? order by a1_0.last_name,a1_0.first_name
+Hibernate: select a1_0.id,a1_0.first_name,a1_0.gender,a1_0.last_name from actors a1_0 where a1_0.id=?
+Hibernate: select a1_0.id,a1_0.first_name,a1_0.gender,a1_0.last_name from actors a1_0 where a1_0.id=?
+Hibernate: select a1_0.id,a1_0.first_name,a1_0.gender,a1_0.last_name from actors a1_0 where a1_0.id=?
+Hibernate: select a1_0.id,a1_0.first_name,a1_0.gender,a1_0.last_name from actors a1_0 where a1_0.id=?
+Hibernate: select a1_0.id,a1_0.first_name,a1_0.gender,a1_0.last_name from actors a1_0 where a1_0.id=?
+Hibernate: select a1_0.id,a1_0.first_name,a1_0.gender,a1_0.last_name from actors a1_0 where a1_0.id=?
+Hibernate: select a1_0.id,a1_0.first_name,a1_0.gender,a1_0.last_name from actors a1_0 where a1_0.id=?
+Hibernate: select a1_0.id,a1_0.first_name,a1_0.gender,a1_0.last_name from actors a1_0 where a1_0.id=?
+Hibernate: select a1_0.id,a1_0.first_name,a1_0.gender,a1_0.last_name from actors a1_0 where a1_0.id=?
+Hibernate: select a1_0.id,a1_0.first_name,a1_0.gender,a1_0.last_name from actors a1_0 where a1_0.id=?
+Hibernate: select a1_0.id,a1_0.first_name,a1_0.gender,a1_0.last_name from actors a1_0 where a1_0.id=?
+Hibernate: select a1_0.id,a1_0.first_name,a1_0.gender,a1_0.last_name from actors a1_0 where a1_0.id=?
+Hibernate: select a1_0.id,a1_0.first_name,a1_0.gender,a1_0.last_name from actors a1_0 where a1_0.id=?
+Hibernate: select a1_0.id,a1_0.first_name,a1_0.gender,a1_0.last_name from actors a1_0 where a1_0.id=?
+Hibernate: select a1_0.id,a1_0.first_name,a1_0.gender,a1_0.last_name from actors a1_0 where a1_0.id=?
+Hibernate: select a1_0.id,a1_0.first_name,a1_0.gender,a1_0.last_name from actors a1_0 where a1_0.id=?
+Hibernate: select a1_0.id,a1_0.first_name,a1_0.gender,a1_0.last_name from actors a1_0 where a1_0.id=?
+Hibernate: select a1_0.id,a1_0.first_name,a1_0.gender,a1_0.last_name from actors a1_0 where a1_0.id=?
+Hibernate: select a1_0.id,a1_0.first_name,a1_0.gender,a1_0.last_name from actors a1_0 where a1_0.id=?
+Hibernate: select a1_0.id,a1_0.first_name,a1_0.gender,a1_0.last_name from actors a1_0 where a1_0.id=?
+Hibernate: select a1_0.id,a1_0.first_name,a1_0.gender,a1_0.last_name from actors a1_0 where a1_0.id=?
+Hibernate: select a1_0.id,a1_0.first_name,a1_0.gender,a1_0.last_name from actors a1_0 where a1_0.id=?
+Hibernate: select a1_0.id,a1_0.first_name,a1_0.gender,a1_0.last_name from actors a1_0 where a1_0.id=?
+Hibernate: select a1_0.id,a1_0.first_name,a1_0.gender,a1_0.last_name from actors a1_0 where a1_0.id=?
+Hibernate: select a1_0.id,a1_0.first_name,a1_0.gender,a1_0.last_name from actors a1_0 where a1_0.id=?
+Hibernate: select a1_0.id,a1_0.first_name,a1_0.gender,a1_0.last_name from actors a1_0 where a1_0.id=?
+Hibernate: select a1_0.id,a1_0.first_name,a1_0.gender,a1_0.last_name from actors a1_0 where a1_0.id=?
+Hibernate: select a1_0.id,a1_0.first_name,a1_0.gender,a1_0.last_name from actors a1_0 where a1_0.id=?
+Hibernate: select a1_0.id,a1_0.first_name,a1_0.gender,a1_0.last_name from actors a1_0 where a1_0.id=?
+Hibernate: select a1_0.id,a1_0.first_name,a1_0.gender,a1_0.last_name from actors a1_0 where a1_0.id=?
+Hibernate: select a1_0.id,a1_0.first_name,a1_0.gender,a1_0.last_name from actors a1_0 where a1_0.id=?
+Hibernate: select a1_0.id,a1_0.first_name,a1_0.gender,a1_0.last_name from actors a1_0 where a1_0.id=?
+Hibernate: select a1_0.id,a1_0.first_name,a1_0.gender,a1_0.last_name from actors a1_0 where a1_0.id=?
+Hibernate: select a1_0.id,a1_0.first_name,a1_0.gender,a1_0.last_name from actors a1_0 where a1_0.id=?
+Hibernate: select a1_0.id,a1_0.first_name,a1_0.gender,a1_0.last_name from actors a1_0 where a1_0.id=?
+Hibernate: select a1_0.id,a1_0.first_name,a1_0.gender,a1_0.last_name from actors a1_0 where a1_0.id=?
+Total de papeles: 36
+Julian Arahanga - Apoc
+David (I) Aston - Rhineheart
+Jeremy Ball - Businessman
+Tamara (I) Brown - Potential
+Michael Butcher - Cop Who Captures Neo
+Marcus Chong - Tank
+Steve Dodd - Blind Man
+Matt Doran - Mouse
+Laurence Fishburne - Morpheus
+Gloria Foster - Oracle
+Paul (I) Goddard - Agent Brown
+Denni Gordon - Priestess
+Marc Gray - Choi
+Nigel Harbach - Parking Cop
+Fiona Johnson - Woman in Red
+Harry (I) Lawrence - Old Man
+Bernard Ledger - Big Cop
+Belinda McClory - Switch
+Carrie-Anne Moss - Trinity
+Ada Nicodemou - Dujour
+David (I) O'Connor - FedEx Man
+Joe Pantoliano - Cypher
+Anthony Ray Parker - Dozer
+Janaya Pender - Potential
+Luke Quinton - Security Guard
+Keanu Reeves - Neo
+Chris (III) Scott - Cop
+Robert Simper - Cop
+Robert (VII) Taylor - Agent Jones
+Natalie Tjen - Potential
+Hugo Weaving - Agent Smith
+Adryn White - Potential
+Elenor Witt - Potential
+Rowan Witt - Spoon Boy
+Lawrence Woodward - Guard
+Bill (I) Young - Lieutenant
+
+== 3 · Filmografía de Kevin Bacon ==
+Hibernate: select a1_0.id,a1_0.first_name,a1_0.gender,a1_0.last_name from actors a1_0 where upper(a1_0.first_name)=upper(?) and upper(a1_0.last_name)=upper(?)
+Hibernate: select r1_0.id,r1_0.actor_id,r1_0.role,r1_0.movie_id from roles r1_0 left join movies m1_0 on m1_0.id=r1_0.movie_id where r1_0.actor_id=? order by m1_0.year
+Hibernate: select m1_0.id,m1_0.name,m1_0.poster_url,m1_0.rating,m1_0.year from movies m1_0 where m1_0.id=?
+Hibernate: select m1_0.id,m1_0.name,m1_0.poster_url,m1_0.rating,m1_0.year from movies m1_0 where m1_0.id=?
+Hibernate: select m1_0.id,m1_0.name,m1_0.poster_url,m1_0.rating,m1_0.year from movies m1_0 where m1_0.id=?
+Hibernate: select m1_0.id,m1_0.name,m1_0.poster_url,m1_0.rating,m1_0.year from movies m1_0 where m1_0.id=?
+Hibernate: select m1_0.id,m1_0.name,m1_0.poster_url,m1_0.rating,m1_0.year from movies m1_0 where m1_0.id=?
+Hibernate: select m1_0.id,m1_0.name,m1_0.poster_url,m1_0.rating,m1_0.year from movies m1_0 where m1_0.id=?
+Hibernate: select m1_0.id,m1_0.name,m1_0.poster_url,m1_0.rating,m1_0.year from movies m1_0 where m1_0.id=?
+Hibernate: select m1_0.id,m1_0.name,m1_0.poster_url,m1_0.rating,m1_0.year from movies m1_0 where m1_0.id=?
+Hibernate: select m1_0.id,m1_0.name,m1_0.poster_url,m1_0.rating,m1_0.year from movies m1_0 where m1_0.id=?
+Total de películas: 9
+1978 - Animal House - Chip Diller
+1984 - Footloose - Ren McCormack
+1987 - Planes, Trains & Automobiles - Taxi racer
+1991 - JFK - Willie O'Keefe
+1992 - Few Good Men, A - Capt. Jack Ross
+1995 - Apollo 13 - Jack Swigert
+1999 - Stir of Echoes - Tom Witzky
+2000 - Hollow Man - Sebastian Caine
+2003 - Mystic River - Sean Devine
+
+== 4 · Películas de Quentin Tarantino ==
+Hibernate: select distinct m1_0.id,m1_0.name,m1_0.poster_url,m1_0.rating,m1_0.year from movies m1_0 left join movies_directors d1_0 on m1_0.id=d1_0.movie_id left join directors d1_1 on d1_1.id=d1_0.director_id where upper(d1_1.first_name)=upper(?) and upper(d1_1.last_name)=upper(?) order by m1_0.year
+1992 - Reservoir Dogs
+1994 - Pulp Fiction
+2003 - Kill Bill: Vol. 1
+2004 - Kill Bill: Vol. 2
+
+== 5 · Películas de Sci-Fi ==
+Hibernate: select m1_0.id,m1_0.name,m1_0.poster_url,m1_0.rating,m1_0.year from movies m1_0 left join movies_genres g1_0 on m1_0.id=g1_0.movie_id left join genres g1_1 on g1_1.id=g1_0.genre_id where upper(g1_1.name)=upper(?) order by m1_0.rating desc
+Total: 6
+Star Wars - 8.8
+Matrix, The - 8.5
+Aliens - 8.2
+Pi - 7.5
+Vanilla Sky - 6.9
+Hollow Man - 5.3
+
+== 6 · Top 10 películas ==
+Hibernate: select m1_0.id,m1_0.name,m1_0.poster_url,m1_0.rating,m1_0.year from movies m1_0 where m1_0.rating is not null order by m1_0.rating desc,m1_0.name limit ?
+Godfather, The - 9.0
+Shawshank Redemption, The - 9.0
+Star Wars - 8.8
+Memento - 8.7
+Pulp Fiction - 8.7
+Fight Club - 8.5
+Matrix, The - 8.5
+Kill Bill: Vol. 1 - 8.4
+Braveheart - 8.3
+Garden State - 8.3
+
+== 7 · Películas sin nota ==
+Hibernate: select m1_0.id,m1_0.name,m1_0.poster_url,m1_0.rating,m1_0.year from movies m1_0 where m1_0.rating is null order by m1_0.name
+Batman Begins (2005)
+Pirates of the Caribbean (2003)
+
+== 8 · Películas cuyo título contiene 'the' ==
+Hibernate: select m1_0.id,m1_0.name,m1_0.poster_url,m1_0.rating,m1_0.year from movies m1_0 where upper(m1_0.name) like upper(?) escape '\\' order by m1_0.name
+Total: 6
+Godfather, The
+Little Mermaid, The
+Matrix, The
+O Brother, Where Art Thou?
+Pirates of the Caribbean
+Shawshank Redemption, The
+
+== 9 · Usuario, comentario y lista de prueba ==
+Hibernate: select u1_0.id,u1_0.active,u1_0.created_at,u1_0.email,u1_0.password,u1_0.user_role,u1_0.username from users u1_0 where u1_0.username=?
+Hibernate: select c1_0.id from comments c1_0 where c1_0.user_id=? and c1_0.movie_id=? limit ?
+Hibernate: select ml1_0.id,ml1_0.created_at,ml1_0.description,ml1_0.name,ml1_0.user_id from movie_lists ml1_0 where ml1_0.user_id=? and ml1_0.name=?
+Hibernate: select m1_0.list_id,m1_1.id,m1_1.name,m1_1.poster_url,m1_1.rating,m1_1.year from movie_lists_movies m1_0 join movies m1_1 on m1_1.id=m1_0.movie_id where m1_0.list_id=?
+Usuario: prueba
+Hibernate: select count(c1_0.id) from comments c1_0 where c1_0.movie_id=?
+Comentarios sobre Matrix: 1
+Películas en la lista: 6
+
+== 10 · Crear y borrar película de prueba ==
+Hibernate: insert into directors (first_name,last_name) values (?,?)
+Hibernate: select g1_0.id,g1_0.name from genres g1_0 where upper(g1_0.name)=upper(?)
+Hibernate: insert into movies (name,poster_url,rating,year) values (?,?,?,?)
+Hibernate: insert into movies_directors (movie_id,director_id) values (?,?)
+Hibernate: insert into movies_genres (movie_id,genre_id) values (?,?)
+Hibernate: insert into roles (actor_id,role,movie_id) values (?,?,?)
+Hibernate: insert into comments (created_at,movie_id,text,updated_at,user_id) values (?,?,?,?,?)
+Hibernate: insert into movie_lists_movies (list_id,movie_id) values (?,?)
+Antes del borrado:
+Hibernate: select count(r1_0.id) from roles r1_0 where r1_0.actor_id=?
+Películas de Kevin Bacon: 10
+Películas en la lista: 7
+Hibernate: delete from roles where id=?
+Hibernate: delete from comments where id=?
+Hibernate: delete from movie_lists_movies where list_id=? and movie_id=?
+Hibernate: delete from movies_directors where movie_id=?
+Hibernate: delete from movies_genres where movie_id=?
+Hibernate: delete from movies where id=?
+Después del borrado:
+Hibernate: select count(r1_0.id) from roles r1_0 where r1_0.actor_id=?
+Películas de Kevin Bacon: 9
+Películas en la lista: 6
+Hibernate: select r1_0.id from roles r1_0 where r1_0.actor_id=? and r1_0.movie_id=? limit ?
+El papel de prueba existe: false
+Hibernate: select c1_0.id from comments c1_0 where c1_0.user_id=? and c1_0.movie_id=? limit ?
+El comentario de prueba existe: false
+
+========== FIN DE LAS COMPROBACIONES ==========
+
+2026-12-06T23:04:34.973+01:00  INFO 35472 --- [imdb_dwes] [ionShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-12-06T23:04:34.974+01:00  INFO 35472 --- [imdb_dwes] [ionShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-12-06T23:04:34.976+01:00  INFO 35472 --- [imdb_dwes] [ionShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+
+Process finished with exit code 0
